@@ -1,0 +1,241 @@
+{
+    "partners": [
+        {
+            "style": "orbit",
+            "name": "Orbital",
+            "placement": "partners"
+        },
+        {
+            "style": "peak",
+            "name": "North Peak",
+            "placement": "partners"
+        },
+        {
+            "style": "luma",
+            "name": "Luma",
+            "placement": "partners"
+        },
+        {
+            "style": "vale",
+            "name": "Vale & Co.",
+            "placement": "partners"
+        },
+        {
+            "style": "fold",
+            "name": "Foldway",
+            "placement": "partners"
+        },
+        {
+            "style": "tide",
+            "name": "Tidal",
+            "placement": "partners"
+        },
+        {
+            "style": "arch",
+            "name": "Archo",
+            "placement": "partners"
+        },
+        {
+            "style": "sprig",
+            "name": "Sprig",
+            "placement": "partners"
+        },
+        {
+            "style": "dot",
+            "name": "northpeak",
+            "placement": "stories"
+        },
+        {
+            "style": "caps",
+            "name": "Lumen & Co",
+            "placement": "stories"
+        },
+        {
+            "style": "dot",
+            "name": "Vaultline",
+            "placement": "stories"
+        },
+        {
+            "style": "ring",
+            "name": "oakridge",
+            "placement": "stories"
+        },
+        {
+            "style": "caps",
+            "name": "Brightway",
+            "placement": "stories"
+        },
+        {
+            "style": "ring",
+            "name": "Meridia",
+            "placement": "stories"
+        }
+    ],
+    "stories": [
+        {
+            "name": "Helena Duarte",
+            "subtitle": "Retired teacher · Client since 2018",
+            "portrait": "testimonial-helena.webp",
+            "alt": "Portrait of Helena Duarte, a retired teacher and ShelfWing client",
+            "result": "Retired at 61 — debt-free",
+            "quote": "They turned a messy mix of old accounts into one clear retirement roadmap. For the first time in years, money stopped keeping me up at night.",
+            "video_url": "https://www.youtube.com/watch?v=FTCzCcP-W5M",
+            "duration": "2:14"
+        },
+        {
+            "name": "Thomas Reed",
+            "subtitle": "Small-business owner · Client since 2020",
+            "portrait": "story-thomas-centered.webp",
+            "alt": "Portrait of Thomas Reed, a small-business owner and ShelfWing client",
+            "result": "Sold his firm, kept 30% more",
+            "quote": "Selling my company felt overwhelming until ShelfWing mapped every tax step. I walked away with more than I thought possible and a plan for what comes next.",
+            "video_url": "https://www.youtube.com/watch?v=FTCzCcP-W5M",
+            "duration": "1:48"
+        },
+        {
+            "name": "Ruth & David Moss",
+            "subtitle": "Empty nesters · Clients since 2016",
+            "portrait": "story-ruth-david.webp",
+            "alt": "Portrait of Ruth and David Moss, long-time ShelfWing clients",
+            "result": "Three kids through college",
+            "quote": "We started with one question about college savings. Eight years later, all three kids graduated debt-free and our retirement is still right on schedule.",
+            "video_url": "https://www.youtube.com/watch?v=FTCzCcP-W5M",
+            "duration": "2:37"
+        },
+        {
+            "name": "Priya Nair",
+            "subtitle": "Physician · Client since 2021",
+            "portrait": "story-priya.webp",
+            "alt": "Portrait of Priya Nair, a physician and ShelfWing client",
+            "result": "Paid off $210k in loans",
+            "quote": "Between residency debt and a new practice, I had no time to think about money. ShelfWing built a payoff plan that fit my life, and I hit zero two years early.",
+            "video_url": "https://www.youtube.com/watch?v=FTCzCcP-W5M",
+            "duration": "1:56"
+        },
+        {
+            "name": "Marcus Bell",
+            "subtitle": "Engineer · Client since 2019",
+            "portrait": "story-marcus-centered.webp",
+            "alt": "Portrait of Marcus Bell, an engineer and ShelfWing client",
+            "result": "On track to retire at 55",
+            "quote": "I always assumed early retirement was for other people. Clear quarterly check-ins showed me exactly how to get there, and now the date is on my calendar.",
+            "video_url": "https://www.youtube.com/watch?v=FTCzCcP-W5M",
+            "duration": "2:05"
+        }
+    ],
+    "posts": [
+        {
+            "title": "Five Retirement Moves to Make Before You Turn 50",
+            "slug": "five-retirement-moves-before-50",
+            "category": "Retirement",
+            "author": "Amelia Hart",
+            "role": "Senior Wealth Advisor",
+            "avatar": "founder-amelia.png",
+            "cover": "blog-retirement.webp",
+            "minutes": 6,
+            "body": "<p>Your fifties are the decade where small decisions compound fastest. Income is usually at its peak, the kids are (mostly) launched, and retirement is close enough to plan in real numbers.</p>\n                <h2>1. Max out catch-up contributions</h2>\n                <p>From age 50 you can put extra money into your 401(k) and IRA each year. Over fifteen years that alone can add six figures to your retirement balance — tax-advantaged.</p>\n                <h2>2. Price your retirement, honestly</h2>\n                <p>Most people guess. We build a line-by-line budget for the life you actually want — travel, help for the kids, healthcare — and work backwards to the number.</p>\n                <blockquote>“The best retirement plans aren’t the most aggressive ones. They’re the ones people can stick with when markets get loud.” <em>— Amelia Hart</em></blockquote>\n                <h2>3. Fix your asset mix</h2>\n                <p>A portfolio that made sense at 35 is usually too risky at 50. Shift gradually toward bonds and cash so a bad year near retirement doesn’t delay it.</p>\n                <figure class=\"w-richtext-align-fullwidth w-richtext-figure-type-image\">\n                  <div>\n                    <img src=\"assets/images/blog-emergency-fund.webp\" alt=\"Client smiling while reviewing her retirement plan on a laptop\">",
+            "published_at": "2026-03-18 00:00:00",
+            "featured": true
+        },
+        {
+            "title": "How to Build an Emergency Fund That Actually Lasts",
+            "slug": "build-an-emergency-fund-that-lasts",
+            "category": "Planning",
+            "author": "Marco Rinaldi",
+            "role": "Co-founder & Lead Planner",
+            "avatar": "founder-marco.png",
+            "cover": "blog-emergency-fund.webp",
+            "minutes": 4,
+            "body": "<p>An emergency fund is the quiet foundation of every good plan. It keeps a job loss, a car repair or a medical bill from turning into credit-card debt or a forced sale of investments.</p>\n                <h2>1. Size it to your life</h2>\n                <p>Three to six months of essential expenses is the classic rule. Single-income households, freelancers and business owners should aim for the top of that range or beyond.</p>\n                <h2>2. Keep it boring and close</h2>\n                <p>Use a high-yield savings account you can reach within a day. The goal is safety and access, not return — this money should never be invested in stocks.</p>\n                <blockquote>“An emergency fund is not an investment. It is the thing that lets your investments stay invested.” <em>— Marco Rinaldi</em></blockquote>\n                <h2>3. Separate it from spending</h2>\n                <p>Keep the fund at a different bank from your everyday account. Out of sight really does mean out of mind when a sale or a holiday comes along.</p>\n                <figure class=\"w-richtext-align-fullwidth w-richtext-figure-type-image\">\n                  <div>\n                    <img src=\"assets/images/blog-retirement.webp\" alt=\"Advisor walking a client through a savings plan\">",
+            "published_at": "2026-03-04 00:00:00",
+            "featured": false
+        },
+        {
+            "title": "The Year-End Tax Checklist Every Family Should Run",
+            "slug": "year-end-tax-checklist",
+            "category": "Taxes",
+            "author": "Sophie Lindqvist",
+            "role": "Tax & Estate Specialist",
+            "avatar": "team-sophie.jpeg",
+            "cover": "blog-tax.webp",
+            "minutes": 5,
+            "body": "<p>The last weeks of the year are the final chance to shape this year's tax bill. A short checklist, run every December, keeps easy savings from slipping past.</p>\n                <h2>1. Top up retirement accounts</h2>\n                <p>Check how much room is left in your 401(k) and IRA. Every extra dollar you defer now lowers this year's taxable income.</p>\n                <h2>2. Harvest losses before December 31</h2>\n                <p>Sell positions that are below cost to offset gains you realised earlier in the year, then reinvest in a similar fund to stay in the market.</p>\n                <blockquote>“Most tax savings are not clever. They are simply done on time.” <em>— Sophie Lindqvist</em></blockquote>\n                <h2>3. Bunch your charitable gifts</h2>\n                <p>Giving two years of donations in one year, or through a donor-advised fund, can push you over the standard deduction and make the gifts count.</p>\n                <h2>4. Use your annual gift exclusion</h2>\n                <p>Each person can give a set amount to anyone each year without touching their lifetime exemption. Unused room does not roll over.</p>\n                <h2>5. Book a review with your advisor</h2>\n                <p>Bring this list to a short meeting. We check the numbers together and note what to change for next year.</p>",
+            "published_at": "2026-02-21 00:00:00",
+            "featured": false
+        },
+        {
+            "title": "A Simple Guide to Tax-Smart Investing",
+            "slug": "guide-to-tax-smart-investing",
+            "category": "Tax",
+            "author": "Amelia Hart",
+            "role": "Senior Wealth Advisor",
+            "avatar": "founder-amelia.png",
+            "cover": "blog-retirement.webp",
+            "minutes": 5,
+            "body": "<p>Where you hold an investment can matter almost as much as what you hold. Asset location is one of the few free lunches in investing — and most families never use it.</p>\n                <h2>1. Know your three buckets</h2>\n                <p>Taxable accounts, tax-deferred accounts like a 401(k), and tax-free accounts like a Roth IRA are each taxed differently. The trick is matching each investment to the bucket that suits it.</p>\n                <h2>2. Put bonds where taxes are deferred</h2>\n                <p>Bond interest is taxed as ordinary income, so it usually belongs in tax-deferred accounts where it can grow untouched.</p>\n                <blockquote>“You cannot control the market, but you can control how much of your return you hand over in taxes.” <em>— Amelia Hart</em></blockquote>\n                <h2>3. Keep broad stock funds in taxable</h2>\n                <p>Low-turnover index funds generate few taxable events and qualify for lower capital-gains rates, which makes them a good fit for taxable accounts.</p>\n                <figure class=\"w-richtext-align-fullwidth w-richtext-figure-type-image\">\n                  <div>\n                    <img src=\"assets/images/blog-retirement.webp\" alt=\"Advisor presenting an investment chart\">",
+            "published_at": "2026-02-20 00:00:00",
+            "featured": false
+        },
+        {
+            "title": "Trusts vs. Wills: Which One Do You Really Need?",
+            "slug": "trusts-vs-wills",
+            "category": "Estate",
+            "author": "Sophie Lindqvist",
+            "role": "Tax & Estate Specialist",
+            "avatar": "team-sophie.jpeg",
+            "cover": "blog-trusts.webp",
+            "minutes": 7,
+            "body": "<p>Wills and trusts both pass on what you own, but they work in very different ways. Choosing the right one depends on your family, your assets and how much privacy you want.</p>\n                <h2>1. What a will does</h2>\n                <p>A will names who receives your assets and who looks after young children. It is simple and inexpensive, but it goes through probate, which is public and can be slow.</p>\n                <h2>2. What a trust does</h2>\n                <p>A living trust holds assets for your beneficiaries and can skip probate. It also lets you set rules, such as releasing money to children in stages.</p>\n                <blockquote>“The right document is the one your family can actually follow when you are not there to explain it.” <em>— Sophie Lindqvist</em></blockquote>\n                <h2>3. When a will is enough</h2>\n                <p>If your estate is modest, your beneficiaries are adults and you own property in one state, a clear will is often all you need.</p>\n                <h2>4. When a trust makes sense</h2>\n                <p>Blended families, property in several states, a family business or a child who needs support for life are all good reasons to consider a trust.</p>\n                <h2>5. Keep it up to date</h2>\n                <p>Whichever you choose, review it after every big life event. An outdated plan can be worse than none.</p>",
+            "published_at": "2026-02-09 00:00:00",
+            "featured": false
+        },
+        {
+            "title": "What a Fiduciary Advisor Really Does for You",
+            "slug": "what-a-fiduciary-advisor-does",
+            "category": "Advice",
+            "author": "Marco Rinaldi",
+            "role": "Co-founder & Lead Planner",
+            "avatar": "founder-marco.png",
+            "cover": "blog-emergency-fund.webp",
+            "minutes": 3,
+            "body": "<p>“Fiduciary” is one of the most important words in financial advice — and one of the least understood. Here is what it actually means for you.</p>\n                <h2>1. Your interests come first</h2>\n                <p>A fiduciary is legally required to put your interests ahead of their own, every time. That rules out recommending a product simply because it pays a bigger commission.</p>\n                <h2>2. Conflicts must be disclosed</h2>\n                <p>If a conflict of interest exists, a fiduciary must tell you about it in plain language before you act on the advice.</p>\n                <blockquote>“If you cannot see how your advisor gets paid, assume you are paying more than you think.” <em>— Marco Rinaldi</em></blockquote>\n                <h2>3. Fees should be simple</h2>\n                <p>Fee-only fiduciaries are paid only by you. A flat, published fee means the advice cannot be bent by what is sold.</p>\n                <figure class=\"w-richtext-align-fullwidth w-richtext-figure-type-image\">\n                  <div>\n                    <img src=\"assets/images/blog-emergency-fund.webp\" alt=\"Client smiling while reviewing her plan on a laptop\">",
+            "published_at": "2026-02-06 00:00:00",
+            "featured": false
+        },
+        {
+            "title": "Why Boring Index Funds Still Win Over Ten Years",
+            "slug": "why-index-funds-still-win",
+            "category": "Investing",
+            "author": "Daniel Osei",
+            "role": "Head of Planning",
+            "avatar": "team-daniel.jpeg",
+            "cover": "blog-index.webp",
+            "minutes": 6,
+            "body": "<p>Every year brings a new hot fund, and every decade most of them trail a plain index fund. The reasons are simple, and they are why we build most portfolios this way.</p>\n                <h2>1. Costs compound too</h2>\n                <p>A fee of one percent a year sounds small. Over ten years it can take a tenth of your returns. Index funds keep that drag close to zero.</p>\n                <h2>2. You own the whole market</h2>\n                <p>Instead of guessing which companies will win, an index fund holds them all. You will always own the next great company.</p>\n                <blockquote>“Boring is a feature. The less exciting your portfolio, the more likely you are to leave it alone.” <em>— Daniel Osei</em></blockquote>\n                <h2>3. Fewer decisions, fewer mistakes</h2>\n                <p>Most investors lose money by trading at the wrong time. A simple portfolio removes most of the chances to make that mistake.</p>\n                <h2>4. Taxes stay low</h2>\n                <p>Index funds rarely sell holdings, so they pass on fewer taxable gains each year.</p>\n                <h2>5. Rebalance, do not react</h2>\n                <p>Check your mix once or twice a year and bring it back to target. That is all the activity a long-term portfolio needs.</p>",
+            "published_at": "2026-01-28 00:00:00",
+            "featured": false
+        }
+    ],
+    "faqs": [
+        {
+            "question": "What is Amazon SEO?",
+            "answer": "Amazon SEO helps shoppers find your products in Amazon search. We match the words in your listing to the terms shoppers use and make key details easier to spot."
+        },
+        {
+            "question": "What does the free listing audit cover?",
+            "answer": "We review your title, bullet points and keywords. We also compare your listing with competing products and show you which changes to make first."
+        },
+        {
+            "question": "How do you choose keywords for my product?",
+            "answer": "We look at shopper searches, competing listings and your product’s features. For example, we’d only target “leakproof gym bottle” if your bottle has a leakproof lid."
+        },
+        {
+            "question": "Do I need to run Amazon ads for SEO?",
+            "answer": "No. We can improve your listing without an ad budget. If you already run ads, we can use your search term reports to find phrases that have led to orders."
+        },
+        {
+            "question": "How will I know if the changes are working?",
+            "answer": "With ShelfWing Monthly, we compare organic rankings, search clicks and conversion rates before and after each update. Your monthly report shows what changed and what we recommend testing next."
+        }
+    ]
+}

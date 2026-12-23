@@ -1,0 +1,35 @@
+/* Optional visible states for parts that stay collapsed in the published template. */
+.faq-q-text.is-active {
+  color: var(--_colors---text--inverse);
+}
+.faq-toggle.is-active {
+  background-color: var(--_colors---brand--lime);
+}
+.faq-plus.is-active {
+  display: none;
+}
+.faq-minus.is-active {
+  display: block;
+}
+.faq-answer.is-active,
+.service-detail.is-active {
+  max-height: 40rem;
+  padding-top: var(--_spacing---space-12);
+  opacity: 1;
+}
+.service-num.is-active {
+  color: var(--_colors---brand--forest);
+}
+.svc-arrow-closed.is-active {
+  opacity: 0;
+}
+.svc-arrow-open.is-active {
+  opacity: 1;
+}
+@media (min-width: 992px) {
+  .svc-thumb-wrap.is-active {
+    width: var(--_size---service-thumb-width);
+    height: var(--_size---service-thumb-height);
+    opacity: 1;
+  }
+}

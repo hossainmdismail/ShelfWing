@@ -1,0 +1,1 @@
+{{ $audit['capacity'] }} <mark>{{ $audit['material'] }}</mark> Water Bottle with <mark>{{ $audit['feature'] }}</mark>, Blue
