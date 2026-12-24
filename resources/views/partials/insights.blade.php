@@ -37,7 +37,7 @@
                 </div>
                 <div class="guide-bottom">
                   <div>{{ $site['guide_info'] ?? '42 pages · PDF' }}</div>
-                  <a data-wf--button-arrow--variant="forest-arrow" href="{{ $site['guide_url'] ?? '#contact' }}" class="button-group w-inline-block">
+                  <a data-wf--button-arrow--variant="forest-arrow" href="{{ $site['guide_url'] ?? route('contact') }}" class="button-group w-inline-block">
                     <div class="button-primary">
                       <div class="button-text-wrap">
                         <div class="button-text">Download</div>

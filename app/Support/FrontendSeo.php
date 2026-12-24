@@ -20,6 +20,10 @@ class FrontendSeo
             $title = $seo['about_title'] ?? 'About '.$name.' | Amazon SEO';
             $description = $seo['about_description'] ?? 'Learn how '.$name.' helps Amazon sellers research keywords, write clearer product listings and track organic search performance.';
         }
+        if ($key === 'contact') {
+            $title = $seo['contact_title'] ?? 'Contact '.$name.' | Amazon SEO';
+            $description = $seo['contact_description'] ?? 'Contact '.$name.' to request a free Amazon listing audit, book a call or ask about Amazon SEO services.';
+        }
         if ($key === 'journal.index') {
             $title = 'Journal | '.$name;
             $description = 'Read the latest articles and guides from '.$name.'.';
@@ -40,7 +44,9 @@ class FrontendSeo
                     'email' => $site['email'] ?? null, 'telephone' => $site['phone'] ?? null,
                 ]),
                 ['@type' => 'WebSite', 'name' => $name, 'url' => $base, 'publisher' => ['@id' => $base.'#organization']],
-                ['@type' => $key === 'about' ? 'AboutPage' : 'WebPage', 'name' => $title, 'description' => $description, 'url' => $canonical],
+                ['@type' => match ($key) {
+                    'about' => 'AboutPage', 'contact' => 'ContactPage', default => 'WebPage'
+                }, 'name' => $title, 'description' => $description, 'url' => $canonical],
             ],
         ];
 

@@ -6888,3 +6888,9 @@ blockquote {
 .extra-logo > :is(a,.partner-image,.logo-item) { width: var(--logo-slot); height: calc(var(--logo-slot) * .22); display: flex; align-items: center; justify-content: center; }
 .journal-pagination { display: flex; justify-content: center; gap: 2rem; }
 .post-rich img { max-width: 100%; height: auto; }
+
+#contact-form { scroll-margin-top: 24px; }
+#contact-form .contact-text { overflow-wrap: anywhere; }
+#contact-form .form-error { color: #922b24; border: 1px solid currentColor; }
+#contact-form .form-checkbox { width: 18px; height: 18px; }
+#contact-form button.button-group { align-self: flex-start; background: transparent; padding: 0; }

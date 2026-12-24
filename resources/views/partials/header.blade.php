@@ -34,7 +34,7 @@
                 <div>{{ $site['phone'] }}</div>
               </a>
               @endif
-              <a data-wf--button--variant="primary" href="#contact" class="button-primary">
+              <a data-wf--button--variant="primary" href="{{ route('contact', ['interest' => 'call']) }}#contact-form" class="button-primary">
                 <div class="button-text-wrap">
                   <div class="button-text">Book a call</div>
                   <div aria-hidden="true" class="button-text">Book a call</div>

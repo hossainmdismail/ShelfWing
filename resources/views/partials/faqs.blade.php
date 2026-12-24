@@ -63,7 +63,7 @@
                   <h3 class="heading-h3">Still have a question?</h3>
                   <p class="text-body is-dark max-380">Send us your Amazon listing and tell us what you’d like to improve.</p>
                 </div>
-                <a data-wf--button-arrow--variant="forest-arrow" href="#contact" class="button-group w-inline-block">
+                <a data-wf--button-arrow--variant="forest-arrow" href="{{ route('contact') }}" class="button-group w-inline-block">
                   <div class="button-primary">
                     <div class="button-text-wrap">
                       <div class="button-text">Ask our SEO team</div>

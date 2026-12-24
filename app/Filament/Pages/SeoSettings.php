@@ -43,6 +43,12 @@ class SeoSettings extends SettingsPage
                 Textarea::make('about_description')->label('Meta description')->maxLength(500),
                 $this->image('about_image')->label('Social image'),
             ]),
+            Section::make('Contact page')->columns(2)->schema([
+                TextInput::make('contact_title')->label('Meta title')->maxLength(200),
+                Select::make('contact_robots')->label('Robots')->options(array_combine($robots, $robots)),
+                Textarea::make('contact_description')->label('Meta description')->maxLength(500),
+                $this->image('contact_image')->label('Social image'),
+            ]),
         ];
     }
 }

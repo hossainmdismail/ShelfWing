@@ -16,7 +16,7 @@
               <h1 class="heading-display hero-heading">Grow, Protect &amp; Pass On Your Wealth <span class="text-accent">With Clarity</span></h1>
               <p class="hero-text">Independent, fee-only advisors who turn your income, savings and goals into one calm, long-term plan.</p>
               <div class="hero-ctas">
-                <a data-wf--button-arrow--variant="primary" href="#contact" class="button-group w-inline-block">
+                <a data-wf--button-arrow--variant="primary" href="{{ route('contact', ['interest' => 'call']) }}#contact-form" class="button-group w-inline-block">
                   <div class="button-primary">
                     <div class="button-text-wrap">
                       <div class="button-text">Book a consultation</div>
@@ -230,7 +230,7 @@
                 <div><h3 class="heading-h3">Competitors rank higher</h3>Similar products keep appearing ahead of yours.</div>
               </li>
             </ul>
-            <a data-wf--button-arrow--variant="primary" href="#contact" class="button-group w-inline-block">
+            <a data-wf--button-arrow--variant="primary" href="{{ route('contact', ['interest' => 'audit']) }}#contact-form" class="button-group w-inline-block">
               <div class="button-primary">
                 <div class="button-text-wrap">
                   <div class="button-text">Get My Free Amazon Audit</div>
@@ -476,7 +476,7 @@
                 </div>
               </div>
               <div class="audit-action">
-                <a data-wf--button-arrow--variant="lime" href="#contact" class="button-group w-inline-block">
+                <a data-wf--button-arrow--variant="lime" href="{{ route('contact', ['interest' => 'audit']) }}#contact-form" class="button-group w-inline-block">
                   <div class="button-primary w-variant-f13b7a46-c185-f4d1-b562-52624657ebde">
                     <div class="button-text-wrap">
                       <div class="button-text">Get My Free Audit</div>
@@ -587,7 +587,7 @@
                 </table>
               </div>
               <div class="hero-ctas">
-                <a data-wf--button-arrow--variant="primary" href="#contact" class="button-group w-inline-block">
+                <a data-wf--button-arrow--variant="primary" href="{{ route('contact', ['interest' => 'audit']) }}#contact-form" class="button-group w-inline-block">
                   <div class="button-primary">
                     <div class="button-text-wrap">
                       <div class="button-text">Get My Free Audit</div>
@@ -721,7 +721,7 @@
           </div>
           <div class="results-footer">
             <p class="text-h4">See where your listing could improve.</p>
-            <a data-wf--button-arrow--variant="primary" href="#contact" class="button-group w-inline-block">
+            <a data-wf--button-arrow--variant="primary" href="{{ route('contact', ['interest' => 'audit']) }}#contact-form" class="button-group w-inline-block">
               <div class="button-primary">
                 <div class="button-text-wrap">
                   <div class="button-text">Get My Free Audit</div>

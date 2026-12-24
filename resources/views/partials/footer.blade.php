@@ -5,7 +5,7 @@
             <div class="footer-cta">
               <h2 class="heading-display is-inverse">Let’s Build a Plan <span class="text-lime is-block">You Can Live With.</span></h2>
               <div class="hero-ctas footer-buttons">
-                <a data-wf--button-arrow--variant="lime" href="#contact" class="button-group w-inline-block">
+                <a data-wf--button-arrow--variant="lime" href="{{ route('contact', ['interest' => 'call']) }}#contact-form" class="button-group w-inline-block">
                   <div class="button-primary w-variant-f13b7a46-c185-f4d1-b562-52624657ebde">
                     <div class="button-text-wrap">
                       <div class="button-text">Book a free call</div>
@@ -56,7 +56,7 @@
                 <div class="text-eyebrow is-lime">Company</div>
                 <a href="{{ route('about') }}" class="footer-link">About</a>
                 <a href="{{ route('about') }}#advisors" class="footer-link">Team</a>
-                <a href="advisors.html#careers" class="footer-link">Careers</a>
+                <a href="{{ route('contact') }}" class="footer-link">Contact us</a>
                 <a href="{{ route('journal.index') }}" class="footer-link">Journal</a>
               </div>
               <div class="footer-col">
