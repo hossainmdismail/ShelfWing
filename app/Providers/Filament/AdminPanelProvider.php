@@ -8,6 +8,7 @@ use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Navigation\NavigationItem;
 use Filament\Pages\Dashboard;
 use Filament\Panel;
 use Filament\PanelProvider;
@@ -35,6 +36,12 @@ class AdminPanelProvider extends PanelProvider
             ->brandLogo(fn () => GlobalSetting::current()->logo())
             ->favicon(fn () => GlobalSetting::current()->favicon())
             ->userMenuItems([Action::make('website')->label('Visit website')->url(fn () => route('home'))->openUrlInNewTab()])
+            ->navigationItems([
+                NavigationItem::make('Buyer Portal')
+                    ->icon('heroicon-o-shopping-bag')
+                    ->sort(-1)
+                    ->url(fn () => route('filament.buyer.pages.dashboard')),
+            ])
             ->colors([
                 'primary' => Color::Emerald,
             ])
@@ -46,7 +53,6 @@ class AdminPanelProvider extends PanelProvider
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->widgets([
                 AccountWidget::class,
-
             ])
             ->middleware([
                 DisableBladeIconComponents::class,

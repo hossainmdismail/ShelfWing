@@ -58,6 +58,7 @@
                 <a href="{{ route('about') }}#advisors" class="footer-link">Team</a>
                 <a href="{{ route('contact') }}" class="footer-link">Contact us</a>
                 <a href="{{ route('journal.index') }}" class="footer-link">Journal</a>
+                <a href="{{ route('member.index') }}" class="footer-link">Member history</a>
               </div>
               <div class="footer-col">
                 <div class="text-eyebrow is-lime">Contact</div>
