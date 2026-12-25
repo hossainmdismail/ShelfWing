@@ -73,7 +73,7 @@ class AssignmentResource extends PortalResource
                         TextInput::make('tracking')->maxLength(255)->visible(fn (Get $get) => $get('status') === 'Shipped'),
                     ])->action(fn (Assignment $record, array $data) => BuyerWorkflow::transition($record, $data['status'], $data['tracking'] ?? null)),
                 Action::make('feedback')->visible(fn (Assignment $record) => $record->status === 'Delivered')
-                    ->label('Add feedback')->modalDescription('Voluntary private feedback only. Never request an Amazon customer review.')
+                    ->label('Add feedback')->modalDescription('Record private product feedback only. Do not tie rewards to public posts.')
                     ->schema([
                         Select::make('type')->options(static::choices(['Product feedback', 'Delivery issue', 'Follow-up']))->required(),
                         Textarea::make('body')->label('Submission')->maxLength(5000)->required()->rows(5),

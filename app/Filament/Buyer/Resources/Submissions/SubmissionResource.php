@@ -24,7 +24,7 @@ class SubmissionResource extends PortalResource
 
     public static function table(Table $table): Table
     {
-        return $table->description('Record voluntary feedback from a delivered product in Product Assignments. No Amazon reviews required.')
+        return $table->description('Use Product Assignments to record private feedback after delivery.')
             ->defaultSort('id', 'desc')->columns([
                 TextColumn::make('created_at')->dateTime()->sortable(),
                 TextColumn::make('assignment.member.name')->label('Member')->searchable(),

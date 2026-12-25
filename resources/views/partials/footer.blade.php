@@ -58,6 +58,7 @@
                 <a href="{{ route('about') }}#advisors" class="footer-link">Team</a>
                 <a href="{{ route('contact') }}" class="footer-link">Contact us</a>
                 <a href="{{ route('journal.index') }}" class="footer-link">Journal</a>
+                <a href="{{ route('community') }}" class="footer-link">Buyer community</a>
                 <a href="{{ route('member.index') }}" class="footer-link">Member history</a>
               </div>
               <div class="footer-col">
@@ -85,11 +86,7 @@
             <div class="footer-bottom">
               <div>{{ $site['copyright'] ?? '© '.date('Y').' '.$site['site_name'].'. All rights reserved.' }}</div>
               <div class="footer-util">
-                <a href="style-guide.html" class="footer-link is-small">Style guide</a>
-                <a href="licenses.html" class="footer-link is-small">Licenses</a>
-                <a href="changelog.html" class="footer-link is-small">Changelog</a>
-                <a href="instructions.html" class="footer-link is-small">Instructions</a>
-                <a href="404.html" class="footer-link is-small">404</a>
+                <a href="{{ route('privacy') }}" class="footer-link is-small">Privacy Policy</a>
               </div>
             </div>
           </div>

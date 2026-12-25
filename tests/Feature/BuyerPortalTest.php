@@ -103,11 +103,25 @@ class BuyerPortalTest extends TestCase
         $this->post('/member', ['member_id' => $suffix])->assertStatus(429);
     }
 
+    public function test_community_video_sources_support_partial_playback(): void
+    {
+        $this->get('/buyer/apply')->assertOk()->assertSeeInOrder([
+            'apply-logo', 'controls playsinline', 'community-poster.webp',
+            'community-540.mp4', 'community-720.mp4', 'Play community video', 'Video progress',
+            'Enter fullscreen', 'community-player.js', 'What would you like to try?',
+        ]);
+        foreach ([540, 720] as $height) {
+            $this->get(route('buyer.video', $height), ['Range' => 'bytes=0-99'])
+                ->assertStatus(206)->assertHeader('Content-Type', 'video/mp4')->assertHeader('Content-Length', '100');
+        }
+        $this->get('/buyer/community-999.mp4')->assertNotFound();
+    }
+
     public function test_public_application_is_isolated_from_admin_and_cannot_self_approve(): void
     {
         $this->get('/buyer')->assertRedirect('/buyer/login');
         $this->get('/buyer/login')->assertOk()->assertSee('Buyer Portal');
-        $this->get('/buyer/apply')->assertOk()->assertSee('never requires an Amazon customer review');
+        $this->get('/buyer/apply')->assertOk()->assertSee('participation terms')->assertDontSee('Amazon customer review')->assertDontSee('Amazon review');
         $this->post('/buyer/apply', [])->assertSessionHasErrors(['email', 'consent', 'phone', 'location']);
         $this->post('/buyer/apply', [...$this->applicant(), 'status' => 'Approved', 'notes' => 'not allowed', 'source' => 'forged'])->assertRedirect('/buyer/apply')->assertSessionHas('applied');
         $lead = Lead::sole();

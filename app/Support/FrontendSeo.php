@@ -16,6 +16,15 @@ class FrontendSeo
         $description = $seo[$key.'_description'] ?? $seo['description'] ?? $site['tagline'] ?? $name;
         $base = rtrim($seo['canonical_base'] ?? config('app.url'), '/').'/';
         $canonical = $base.ltrim(route($key, $post ? [$post->slug] : [], absolute: false), '/');
+        if (in_array($key, ['privacy', 'community.privacy'], true)) {
+            $policy = trans($key === 'privacy' ? 'privacy.privacy' : 'privacy.community');
+            $title = $policy['title'].' | '.$name;
+            $description = $policy['description'];
+        }
+        if ($key === 'community') {
+            $title = $name.' Community | Try new products';
+            $description = 'Explore the '.$name.' buyer community. Find out how product matching works, compare membership tiers and apply to join for free.';
+        }
         if ($key === 'about') {
             $title = $seo['about_title'] ?? 'About '.$name.' | Amazon SEO';
             $description = $seo['about_description'] ?? 'Learn how '.$name.' helps Amazon sellers research keywords, write clearer product listings and track organic search performance.';

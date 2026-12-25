@@ -112,7 +112,7 @@
             </div>
             <section class="panel">
                 <h2>Find your membership</h2>
-                <p>Use the ID you received when you joined.</p>
+                <p>Keep your ID private. Anyone with its last 8 characters can see a matching membership summary. A matching email also reveals product names and retail values without inbox verification. <a style="color:inherit;text-decoration:underline" href="{{ route('community.privacy') }}">Community Privacy Policy</a></p>
                 <form method="post" action="{{ route('member.lookup') }}">
                     @csrf
                     <label for="member_id">Member ID</label>

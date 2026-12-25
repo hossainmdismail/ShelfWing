@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/style.css?v=shelfwing-2') }}"/>
     <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('assets/images/shelfwing-touch.png') }}"/>
     <script src="{{ asset('assets/js/main.js') }}"></script>
+    @stack('styles')
   </head>
   <body>
     @if (request()->routeIs('home', 'about'))

@@ -70,6 +70,7 @@
             <label for="contact-message" class="form-label">Message</label>
             <textarea id="contact-message" class="form-input is-textarea w-input" name="message" maxlength="5000" placeholder="Which product or keyword would you like help with?">{{ old('message') }}</textarea>
           </div>
+          <small>See how we use your enquiry in our <a style="color:inherit;text-decoration:underline" href="{{ route('privacy') }}" target="_blank" rel="noopener">Privacy Policy</a>.</small>
           <label class="form-consent">
             <input type="checkbox" name="consent" value="1" required class="form-checkbox" @checked(old('consent') === '1')>
             <span class="form-consent-text">I agree to be contacted about my enquiry. *</span>
